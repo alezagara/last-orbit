@@ -18,9 +18,13 @@
 3. Pick your crews in the lobby. The host starts the match.
 
 - Everybody needs the **same version**. If the game says yours is different, download it here again.
-- If Windows asks the host about the firewall, allow Last Orbit.
-- Some internet routers do not let friends in. The game tells the host then. Let somebody else host.
 - Only share the code with people you know: they connect straight to the host's PC.
+
+**Friends cannot join?** Try these in order:
+1. The host allows Last Orbit when Windows asks about the firewall.
+2. Somebody else hosts. Some internet routers do not let friends in; the game tells the host then.
+3. Everybody uses the same private-network app, such as Radmin VPN or Tailscale. Then host again and send the new code.
+4. The host forwards the UDP port the game shows (normally 24645) in their router.
 
 ![The opening](opening.png)
 

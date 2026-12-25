@@ -1,10 +1,10 @@
 # Last Orbit
 
-**Four crews. Six planets. No refunds.** Paint your ship, drop onto Terra, grab what you can, race the others to the far planets, build your base, and break theirs. For 1 to 12 players, three in each crew. Computer players fill the empty seats. A match takes up to an hour.
+**Four crews. Six planets. No refunds.** Paint your ship, drop onto Terra, grab what you can, race the others to the far planets, build your base, and break theirs. For 1 to 12 players, three in each crew. Computer players fill the empty seats. There is no time limit: the last crew standing wins, usually after about an hour.
 
 ## [Download for Windows](https://github.com/alezagara/last-orbit/releases/latest/download/LastOrbit-windows.zip)
 
-About 410 MB. **Had an older version? Download this one again:** only the same version can play together.
+About 860 MB. **Had an older version? Download this one again:** only the same version can play together.
 
 ![The menu](menu.png)
 
@@ -12,7 +12,7 @@ About 410 MB. **Had an older version? Download this one again:** only the same v
 1. Download the zip, right-click it and choose **Extract All**.
 2. Double-click **LastOrbit.exe**. Nothing gets installed.
 3. Windows may say it does not know this program, because it is home-made. If you trust the person who sent you here, click **More info**, then **Run anyway**.
-4. The first start can take two minutes: the game gets its planets ready for your PC. That page may stand still for a few seconds. After that it starts in seconds.
+4. The first start can take three minutes: the game gets its planets ready for your PC. That page may stand still for half a minute, so please let it work. After that it starts in seconds.
 
 ## Play together
 1. One person clicks **Host a game**, then **Online**, and sends the code to the others in a private message.
@@ -28,10 +28,26 @@ About 410 MB. **Had an older version? Download this one again:** only the same v
 3. Everybody uses the same private-network app, such as Radmin VPN or Tailscale. Then host again and send the new code.
 4. The host forwards the UDP port the game shows (normally 24645) in their router.
 
-![The four crews, on Terra](opening.png)
+![Your ship, just landed on Terra](opening.png)
+
+## New since 0.5.1
+- **All new people:** four human crews, the Red Comets, Blue Divers, Green Rangers and Gold Nomads. New hands too, and this time the thumbs are on the right side.
+- **Two rifles:** the Pulsar (one click, one shot) and the Comet (automatic). Right click looks through the real sight.
+- **The blade is gone.** The drill does its job: small and clean, with a beam. Hold right click, let go, and fly at somebody. Or at a rock.
+- **No time limit:** the last crew standing wins. Late in a match the cores get weaker and weaker, so it does end.
+- **Giving up is allowed:** Esc, then vote with your crew. Your own core blows up. At least it is a very big bang.
+- **Mining:** a bright crack to hit. Three good hits in a row break off a big piece.
+- **Skybreaker:** a launcher for your base. Ships right above it will not enjoy it.
+- **Engines off:** sneak into a parked ship, pull the lever, take it apart.
+- **Every planet has its own ground**, and every big place was built again. Only Ruckus is still filthy.
+- **Bosses** use the place they live in, and every one of them goes down in its own way.
+- **A calmer screen:** no clock and no points in the corner. Big things are announced 90 seconds ahead.
+- **New sounds:** nobody groans any more, and it is quiet while you are down.
+- **Short names** for the materials: Titan, Drift, Volt, Nova, Bio.
+- **Please note:** some weapons and explosions flicker. If flashing light is a problem for you, please do not play this version.
 
 ## New since 0.4.1
-- **Four crews of three:** Red fox, Blue whale, Green frog and Gold lion. Smaller planets, much bigger places on them.
+- **Four crews of three:** Red Comets, Blue Divers, Green Rangers and Gold Nomads. Smaller planets, much bigger places on them.
 - **Your own crosshair:** Settings, then Crosshair. Shape, colour, size and more.
 - **The dash:** hold right click with the blade in your hand, let go, and fly at somebody.
 - **Ride on the roof** of your ship until the pilot boosts, open the back door in the air, float in space with 40 seconds of air.
@@ -55,13 +71,13 @@ About 410 MB. **Had an older version? Download this one again:** only the same v
 | On foot | In the ship |
 |---|---|
 | **W A S D** walk, **Shift** run, **Space** jump, **Ctrl** duck and slide | **E** sit down and stand up |
-| **Left click** shoot or mine, **right click** aim (with the blade: dash), **R** reload | **Mouse** steer, **W S** faster and slower, **Shift** boost |
+| **Left click** shoot or mine, **right click** aim (with the drill: hold, let go, dash), **R** reload | **Mouse** steer, **W S** faster and slower, **Shift** boost |
 | **1 to 8** what you hold, **F** punch, **G** breach charge, **H** take a heal | **Space** up, **Ctrl** down, **Q X** roll |
 | **E** use and take, hold **E** to open and repair | **F** land on flat ground |
 | **Tab** bag and making things, **B** build, **M** map | **Left click** shoot, **right click** torpedo, **G** back door |
 | Hold **K** home to your base, hold **T** dance and wave | **F1** help, with pictures |
 
-![Boomtown, the pirate town on Ruckus](planet.png)
+![The big greenhouse on Lumen](planet.png)
 
 ## Good to know
 This is an early, home-made version. It was made and tested on one PC with a strong graphics card (GeForce RTX 3070 Ti). Weaker PCs and play over the real internet are still being tried out, so expect a few surprises.

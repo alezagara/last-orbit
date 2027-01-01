@@ -98,3 +98,8 @@ About 1.4 GB. **Had an older version? Download this one again:** only the same v
 This is an early, home-made version. It was made and tested on one PC with a strong graphics card (GeForce RTX 3070 Ti). Weaker PCs and play over the real internet are still being tried out, so expect a few surprises. The busiest place is the pirate town on Ruckus.
 
 Made with the [Godot Engine](https://godotengine.org), free software under the [MIT license](https://godotengine.org/license).
+
+## Copyright
+© 2027 alezagara. All rights reserved. You are welcome to download Last Orbit and play it with friends. Please do not copy, change, sell or re-upload the game or its pictures without permission.
+
+The Godot Engine and the free art packs used in the game belong to their makers and keep their own licenses. `GODOT-LICENSE.txt` covers only the Godot Engine, not Last Orbit.

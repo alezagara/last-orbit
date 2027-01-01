@@ -4,7 +4,7 @@
 
 ## [Download for Windows](https://github.com/alezagara/last-orbit/releases/latest/download/LastOrbit-windows.zip)
 
-About 860 MB. **Had an older version? Download this one again:** only the same version can play together.
+About 1.4 GB. **Had an older version? Download this one again:** only the same version can play together.
 
 ![The menu](menu.png)
 
@@ -29,6 +29,21 @@ About 860 MB. **Had an older version? Download this one again:** only the same v
 4. The host forwards the UDP port the game shows (normally 24645) in their router.
 
 ![Your ship, just landed on Terra](opening.png)
+
+## New since 0.7.0
+- **Nothing human on the wild planets:** Cryos has a yeti cave and a goblin tower of ice with blue fire. On Lumen everything has grown, even the seats. Circuit is worn down by its own robot factories. Only crashed ships are ours, and you can explore some of them.
+- **A new pirate town** on Ruckus with rooms to walk into, and **Dead Man's Tab**, a bar in the middle of nowhere. Last-Call Lou serves everybody exactly once.
+- **Pirate ships attack planets.** One comes down over your base, fires its cannons and drops a crew. Shoot it down for loot. Their harbour is Skull Docks.
+- **New guns, all of them**, also the ones from the bosses. A new drill too, and a better drill lets you dash sooner.
+- **Every boss has a weak spot.** The Howler has a proper coat now, the Gardener has bark and moss. Creatures move softly and jump at you, also when you stand on a rock.
+- **Big places can be climbed**, with a chest at the top. You cannot just fly there: they have air guns now.
+- **The Moonbearer** walks across Lumen with its herd. It is peaceful. Do not change that alone.
+- **Black market** in Skull Docks: a full bag of materials for one alien weapon. Which one? He will not say.
+- **Building** snaps to one clean grid. New for your base: shock gates and the Bouncer.
+- **Making things** works only at a bench. The engines are warm after five minutes, and the star gates open later.
+- **Uninvited pilots:** the red button on the desk of an enemy ship switches its engines off for a while.
+- **Even less on the screen.** Pirates and meteors come without asking.
+- **Still in work:** some bosses and houses get their new look in a later version.
 
 ## New since 0.5.1
 - **All new people:** four human crews, the Red Comets, Blue Divers, Green Rangers and Gold Nomads. New hands too, and this time the thumbs are on the right side.
@@ -74,12 +89,12 @@ About 860 MB. **Had an older version? Download this one again:** only the same v
 | **Left click** shoot or mine, **right click** aim (with the drill: hold, let go, dash), **R** reload | **Mouse** steer, **W S** faster and slower, **Shift** boost |
 | **1 to 8** what you hold, **F** punch, **G** breach charge, **H** take a heal | **Space** up, **Ctrl** down, **Q X** roll |
 | **E** use and take, hold **E** to open and repair | **F** land on flat ground |
-| **Tab** bag and making things, **B** build, **M** map | **Left click** shoot, **right click** torpedo, **G** back door |
+| **Tab** bag (at a bench also: making things), **B** build, **M** map | **Left click** shoot, **right click** torpedo, **G** back door |
 | Hold **K** home to your base, hold **T** dance and wave | **F1** help, with pictures |
 
-![The big greenhouse on Lumen](planet.png)
+![The goblin tower on Cryos. Somebody lives in there](planet.png)
 
 ## Good to know
-This is an early, home-made version. It was made and tested on one PC with a strong graphics card (GeForce RTX 3070 Ti). Weaker PCs and play over the real internet are still being tried out, so expect a few surprises.
+This is an early, home-made version. It was made and tested on one PC with a strong graphics card (GeForce RTX 3070 Ti). Weaker PCs and play over the real internet are still being tried out, so expect a few surprises. The busiest place is the pirate town on Ruckus.
 
 Made with the [Godot Engine](https://godotengine.org), free software under the [MIT license](https://godotengine.org/license).
